@@ -9,6 +9,8 @@ public static void main(String[] args) {
 	h.add(new Teacher(103,"shubbhhhvi"));
 	h.add(new Teacher(104,"Avnni"));
 	
+	//hashset should be converted into list 
+	
 	List<Teacher> l=new ArrayList<>(h);
 	Collections.sort(l,new TeacherComparator());
 	

@@ -14,6 +14,7 @@ public static void main(String[] args) {
 	System.out.println(al.lastIndexOf("hai"));
 	System.out.println(al.get(1));
 	System.out.println(al.getLast());
+	System.out.println(al.getFirst());
 	
 	al.add(10); //added 10 at 3rd index so it will return last index of that particular value
 	System.out.println(al.lastIndexOf(10));

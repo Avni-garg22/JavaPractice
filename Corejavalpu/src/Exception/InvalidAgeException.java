@@ -2,9 +2,7 @@ package Exception;
 import java.util.*;
 
 public class InvalidAgeException extends Exception {
-	
-
-InvalidAgeException(String msg){
+	InvalidAgeException(String msg){
 	super(msg);
 }
 }
